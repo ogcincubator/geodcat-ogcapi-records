@@ -1,13 +1,14 @@
 {
+  "metaRegistry": "https://w3id.org/ogc/bblocks/meta-register.json",
   "name": "SKOS - Simple Knowledge Organization System",
   "abstract": "SKOS\u2014Simple Knowledge Organization System\u2014provides a model for expressing the basic structure and content of\nconcept schemes such as thesauri, classification schemes, subject heading lists, taxonomies, folksonomies, and other similar types of controlled vocabulary.\n",
   "description": "Many knowledge organization systems, such as thesauri, taxonomies, classification schemes and subject heading\nsystems, share a similar structure, and are used in similar applications. SKOS captures much of this similarity\nand makes it explicit, to enable data and technology sharing across diverse applications.\n\nThe SKOS data model provides a standard, low-cost migration path for porting existing knowledge organization systems \nto the Semantic Web. SKOS also provides a lightweight, intuitive language for developing and sharing new knowledge\norganization systems. It may be used on its own, or in combination with formal knowledge representation languages\nsuch as the Web Ontology language (OWL).\n",
-  "modified": "2026-05-22T08:53:59.493210",
+  "modified": "2026-11-30T11:53:53.921823",
   "tooling": {
     "bblocks-postprocess": {
-      "commitId": "\"25abca22c897dd633f68c669e182ee84446aa519",
-      "shortCommitId": "\"25abca",
-      "date": "2026-05-21T23:39:18+00:00\""
+      "commitId": "93d81e4c6ce1e9d6f3e8f2d6280ccfef2b790574",
+      "shortCommitId": "93d81e4",
+      "date": "2026-11-30T11:51:49+00:00"
     }
   },
   "gitRepository": "https://github.com/ogcincubator/bblocks-skos",
@@ -30,7 +31,7 @@
       "itemClass": "schema",
       "register": "ogc",
       "version": "0.1",
-      "dateOfLastChange": "2026-05-22",
+      "dateOfLastChange": "2025-10-17",
       "sources": [
         {
           "title": "SKOS Reference",
@@ -50,7 +51,7 @@
         ]
       },
       "dependsOn": [
-        "ogc.ogc-utils.iri-or-curie"
+        "bblocks://ogc.ogc-utils.iri-or-curie"
       ],
       "ldContext": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/common/context.jsonld",
       "schema": {
@@ -64,13 +65,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/ogcincubator/bblocks-skos/blob/master/build/tests/skos/common/",
       "documentation": {
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/json-full/skos/common/index.json"
-        },
         "markdown": {
           "mediatype": "text/markdown",
           "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/markdown/skos/common/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/json-full/skos/common/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -79,16 +80,16 @@
       }
     },
     {
-      "itemIdentifier": "ogc.skos.collection",
-      "name": "SKOS Collection",
-      "abstract": "A Collection as defined in SKOS",
+      "itemIdentifier": "ogc.skos.conceptScheme",
+      "name": "SKOS ConceptScheme",
+      "abstract": "A Concept Scheme as defined in SKOS",
       "highlighted": true,
       "status": "under-development",
       "dateTimeAddition": "2025-02-09T00:00:00Z",
       "itemClass": "schema",
       "register": "ogc",
       "version": "0.1",
-      "dateOfLastChange": "2026-05-22",
+      "dateOfLastChange": "2025-10-17",
       "sources": [
         {
           "title": "SKOS Reference",
@@ -97,7 +98,7 @@
       ],
       "tags": [
         "skos",
-        "collection"
+        "concept scheme"
       ],
       "shaclShapes": {
         "ogc.skos.common": [
@@ -108,32 +109,33 @@
         ]
       },
       "dependsOn": [
-        "ogc.skos.common",
-        "ogc.ogc-utils.iri-or-curie",
-        "ogc.skos.concept"
+        "bblocks://ogc.ogc-utils.iri-or-curie",
+        "bblocks://ogc.skos.common",
+        "bblocks://ogc.skos.concept"
       ],
-      "ldContext": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/collection/context.jsonld",
+      "ldContext": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/conceptScheme/context.jsonld",
       "schema": {
-        "application/yaml": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/collection/schema.yaml",
-        "application/json": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/collection/schema.json"
+        "application/yaml": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/conceptScheme/schema.yaml",
+        "application/json": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/conceptScheme/schema.json"
       },
-      "sourceSchema": "https://ogcincubator.github.io/bblocks-skos/_sources/collection/schema.yaml",
-      "sourceLdContext": "https://ogcincubator.github.io/bblocks-skos/_sources/collection/context.jsonld",
-      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/collection/resolvedProperties.json",
-      "sourceFiles": "https://ogcincubator.github.io/bblocks-skos/_sources/collection/",
+      "sourceSchema": "https://ogcincubator.github.io/bblocks-skos/_sources/conceptScheme/schema.yaml",
+      "sourceLdContext": "https://ogcincubator.github.io/bblocks-skos/_sources/conceptScheme/context.jsonld",
+      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/conceptScheme/resolvedProperties.json",
+      "sourceFiles": "https://ogcincubator.github.io/bblocks-skos/_sources/conceptScheme/",
       "validationPassed": true,
+      "testOutputs": "https://github.com/ogcincubator/bblocks-skos/blob/master/build/tests/skos/conceptScheme/",
       "documentation": {
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/json-full/skos/collection/index.json"
-        },
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/markdown/skos/collection/index.md"
+          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/markdown/skos/conceptScheme/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/json-full/skos/conceptScheme/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://ogcincubator.github.io/bblocks-skos/bblock/ogc.skos.collection"
+          "url": "https://ogcincubator.github.io/bblocks-skos/bblock/ogc.skos.conceptScheme"
         }
       }
     },
@@ -167,10 +169,10 @@
         ]
       },
       "dependsOn": [
-        "ogc.skos.conceptScheme",
-        "ogc.skos.common",
-        "ogc.ogc-utils.iri-or-curie",
-        "ogc.skos.collection"
+        "bblocks://ogc.ogc-utils.iri-or-curie",
+        "bblocks://ogc.skos.collection",
+        "bblocks://ogc.skos.common",
+        "bblocks://ogc.skos.conceptScheme"
       ],
       "ldContext": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/concept/context.jsonld",
       "schema": {
@@ -184,13 +186,13 @@
       "validationPassed": true,
       "testOutputs": "https://github.com/ogcincubator/bblocks-skos/blob/master/build/tests/skos/concept/",
       "documentation": {
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/json-full/skos/concept/index.json"
-        },
         "markdown": {
           "mediatype": "text/markdown",
           "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/markdown/skos/concept/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/json-full/skos/concept/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
@@ -199,16 +201,16 @@
       }
     },
     {
-      "itemIdentifier": "ogc.skos.conceptScheme",
-      "name": "SKOS ConceptScheme",
-      "abstract": "A Concept Scheme as defined in SKOS",
+      "itemIdentifier": "ogc.skos.collection",
+      "name": "SKOS Collection",
+      "abstract": "A Collection as defined in SKOS",
       "highlighted": true,
       "status": "under-development",
       "dateTimeAddition": "2025-02-09T00:00:00Z",
       "itemClass": "schema",
       "register": "ogc",
       "version": "0.1",
-      "dateOfLastChange": "2026-05-22",
+      "dateOfLastChange": "2025-02-19",
       "sources": [
         {
           "title": "SKOS Reference",
@@ -217,7 +219,7 @@
       ],
       "tags": [
         "skos",
-        "concept scheme"
+        "collection"
       ],
       "shaclShapes": {
         "ogc.skos.common": [
@@ -228,33 +230,32 @@
         ]
       },
       "dependsOn": [
-        "ogc.skos.common",
-        "ogc.ogc-utils.iri-or-curie",
-        "ogc.skos.concept"
+        "bblocks://ogc.ogc-utils.iri-or-curie",
+        "bblocks://ogc.skos.common",
+        "bblocks://ogc.skos.concept"
       ],
-      "ldContext": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/conceptScheme/context.jsonld",
+      "ldContext": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/collection/context.jsonld",
       "schema": {
-        "application/yaml": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/conceptScheme/schema.yaml",
-        "application/json": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/conceptScheme/schema.json"
+        "application/yaml": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/collection/schema.yaml",
+        "application/json": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/collection/schema.json"
       },
-      "sourceSchema": "https://ogcincubator.github.io/bblocks-skos/_sources/conceptScheme/schema.yaml",
-      "sourceLdContext": "https://ogcincubator.github.io/bblocks-skos/_sources/conceptScheme/context.jsonld",
-      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/conceptScheme/resolvedProperties.json",
-      "sourceFiles": "https://ogcincubator.github.io/bblocks-skos/_sources/conceptScheme/",
+      "sourceSchema": "https://ogcincubator.github.io/bblocks-skos/_sources/collection/schema.yaml",
+      "sourceLdContext": "https://ogcincubator.github.io/bblocks-skos/_sources/collection/context.jsonld",
+      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-skos/build/annotated/skos/collection/resolvedProperties.json",
+      "sourceFiles": "https://ogcincubator.github.io/bblocks-skos/_sources/collection/",
       "validationPassed": true,
-      "testOutputs": "https://github.com/ogcincubator/bblocks-skos/blob/master/build/tests/skos/conceptScheme/",
       "documentation": {
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/json-full/skos/conceptScheme/index.json"
-        },
         "markdown": {
           "mediatype": "text/markdown",
-          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/markdown/skos/conceptScheme/index.md"
+          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/markdown/skos/collection/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/json-full/skos/collection/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://ogcincubator.github.io/bblocks-skos/bblock/ogc.skos.conceptScheme"
+          "url": "https://ogcincubator.github.io/bblocks-skos/bblock/ogc.skos.collection"
         }
       }
     },
@@ -269,7 +270,7 @@
       "itemClass": "model",
       "register": "ogc",
       "version": "0.1",
-      "dateOfLastChange": "2026-05-22",
+      "dateOfLastChange": "2025-02-19",
       "sources": [
         {
           "title": "SKOS Reference",
@@ -277,9 +278,9 @@
         }
       ],
       "dependsOn": [
-        "ogc.skos.conceptScheme",
-        "ogc.skos.concept",
-        "ogc.skos.collection"
+        "bblocks://ogc.skos.collection",
+        "bblocks://ogc.skos.concept",
+        "bblocks://ogc.skos.conceptScheme"
       ],
       "tags": [
         "skos",
@@ -296,13 +297,13 @@
       "sourceFiles": "https://ogcincubator.github.io/bblocks-skos/_sources/sharedProfile/",
       "validationPassed": true,
       "documentation": {
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/json-full/skos/sharedProfile/index.json"
-        },
         "markdown": {
           "mediatype": "text/markdown",
           "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/markdown/skos/sharedProfile/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://ogcincubator.github.io/bblocks-skos/build/generateddocs/json-full/skos/sharedProfile/index.json"
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
