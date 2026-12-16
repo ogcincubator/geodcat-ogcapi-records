@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-13T03:39:06.496438+00:00",
+  "generated": "2026-12-16T03:31:49.861966+00:00",
   "summary": {
     "total": 15,
-    "passed": 12,
-    "failed": 3,
+    "passed": 13,
+    "failed": 2,
     "result": false
   },
   "bblocks": {
@@ -25,31 +25,8 @@
       "title": "Validation report for ogc.geo.geodcat.stac.projjson - PROJ-JSON schema",
       "bblockName": "PROJ-JSON schema",
       "bblockId": "ogc.geo.geodcat.stac.projjson",
-      "result": false,
+      "result": true,
       "items": [
-        {
-          "source": {
-            "type": "JSONLD_CONTEXT",
-            "requireFail": false,
-            "filename": "build/annotated/geo/geodcat/stac/projjson/context.jsonld",
-            "url": "https://ogcincubator.github.io/geodcat-ogcapi-records/build/annotated/geo/geodcat/stac/projjson/context.jsonld",
-            "language": "jsonld"
-          },
-          "result": false,
-          "hasWarnings": false,
-          "sections": [
-            {
-              "name": "JSON_LD",
-              "title": "JSON-LD",
-              "entries": [
-                {
-                  "isError": true,
-                  "message": "Error generating or validating JSON-LD context: Error resolving reference https://proj.org/en/latest/schemas/v0.2/projjson.schema.json from /github/workspace/build/annotated/geo/geodcat/stac/projjson/schema.yaml: Error loading schema from schema source \"https://proj.org/en/latest/schemas/v0.2/projjson.schema.json\""
-                }
-              ]
-            }
-          ]
-        },
         {
           "source": {
             "type": "EXAMPLE",
@@ -60,7 +37,7 @@
             "snippetIndex": 1,
             "language": "application/json"
           },
-          "result": false,
+          "result": true,
           "hasWarnings": false,
           "sections": [
             {
@@ -70,6 +47,25 @@
                 {
                   "isError": false,
                   "message": "Using examples/geographiccrs.json from examples"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example_1_1.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example_1_1.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example_1_1.ttl",
+                  "size": 32,
+                  "isError": false,
+                  "message": "Output Turtle example_1_1.ttl created"
                 }
               ]
             },
@@ -79,11 +75,9 @@
               "entries": [
                 {
                   "op": "validation",
-                  "result": false,
-                  "exception": "_WrappedReferencingError",
-                  "errorMessage": "Unresolvable: https://proj.org/en/latest/schemas/v0.2/projjson.schema.json",
-                  "isError": true,
-                  "message": "_WrappedReferencingError: Unresolvable: https://proj.org/en/latest/schemas/v0.2/projjson.schema.json"
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
                 }
               ]
             }
@@ -93,9 +87,9 @@
       "globalErrors": {},
       "hasWarnings": false,
       "counts": {
-        "total": 2,
-        "passed": 0,
-        "failed": 2
+        "total": 1,
+        "passed": 1,
+        "failed": 0
       }
     },
     "ogc.geo.geodcat.dcat": {
@@ -1234,7 +1228,7 @@
                 {
                   "op": "shacl-report",
                   "shaclFile": "https://raw.githubusercontent.com/SEMICeu/GeoDCAT-AP/refs/heads/gh-pages/releases/3.1.0/shacl/geodcat-ap-SHACL.ttl",
-                  "graph": "@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix dcterms: <http://purl.org/dc/terms/> .\n@prefix ns1: <http://www.w3.org/ns/adms#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms false ;\n    sh:result [ a sh:ValidationResult ;\n            sh:focusNode <https://some.catalogue/resource/eea_r_3035_10_m_noise-contours-end2017_i_2016_v01_r00> ;\n            sh:resultMessage \"Value does not have class foaf:Agent\" ;\n            sh:resultPath <http://data.europa.eu/930/custodian> ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DatasetShape/79c0c2e1bcab213fd06ca4c1782849db4a11225f> ;\n            sh:value <http://publications.europa.eu/resource/authority/corporate-body/EEA> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode _:cb72ad18426f7df67156d75ea5e937c02d530ff6b6becad9c4e91e78150757e30b ;\n            sh:resultMessage \"Value does not have class vcard:Email\" ;\n            sh:resultPath vcard:hasEmail ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#vcard:KindShape/8cf3e751730442052d1b2174336d21bb838e4aab> ;\n            sh:value <mailto:info@eea.europa.eu> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode _:cbdf75baca9bf0f8f6b963d3009413275a3f4eaeaf1d5fbfb4fc5cfcad09d62499 ;\n            sh:resultMessage \"Value does not have class skos:Concept\" ;\n            sh:resultPath ns1:representationTechnique ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DistributionShape/a016cb765e696433fe29faa313ae6ae2f3f76702> ;\n            sh:value <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/grid> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode _:cb72ad18426f7df67156d75ea5e937c02d530ff6b6becad9c4e91e78150757e30b ;\n            sh:resultMessage \"Value does not have class rdfs:Resource\" ;\n            sh:resultPath vcard:hasURL ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#vcard:KindShape/73ac04d23d41d598457f7d519aa7fbeb74f18317> ;\n            sh:value <http://www.eea.europa.eu> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode [ a prov:Entity ;\n                    dcterms:description \"See the referenced specification\"@en ;\n                    dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notEvaluated> ] ;\n            sh:resultMessage \"Value does not have class skos:Concept\" ;\n            sh:resultPath dcterms:type ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#prov:EntityShape/d32690f7dac709c60b23d3d622151efa09718db5> ;\n            sh:value <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notEvaluated> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode [ a prov:Plan ;\n                    prov:wasDerivedFrom <http://data.europa.eu/eli/reg/2010/1089> ] ;\n            sh:resultMessage \"Value does not have class prov:Entity\" ;\n            sh:resultPath prov:wasDerivedFrom ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#prov:PlanShape/fc258d438279f03ee4f64dacc19890d4d0b90a3d> ;\n            sh:value <http://data.europa.eu/eli/reg/2010/1089> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode _:cbdf75baca9bf0f8f6b963d3009413275a3f4eaeaf1d5fbfb4fc5cfcad09d62499 ;\n            sh:resultMessage \"Value does not have class dcterms:RightsStatement\" ;\n            sh:resultPath dcterms:accessRights ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DistributionShape/ee60fdd4b8581460f5fc4077813b8bb3e3d77441> ;\n            sh:value <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/INSPIRE_Directive_Article13_1e> ] .\n\n_:cb311d13f4979d71e5feb15f77ae5b1c8776986097d756dc90589498f6e9fa2ff04 a vcard:Address ;\n    vcard:country-name \"Denmark\" ;\n    vcard:locality \"Copenhagen\" ;\n    vcard:postal-code \"1050\" ;\n    vcard:region \"K\" ;\n    vcard:street-address \"Kongens Nytorv 6\" .\n\n_:cb822d85a098ec69f34a2ebdb0ffab47240511da3a401cd418fda2956bfea74d57 a dcterms:LicenseDocument ;\n    rdfs:label \"The full noise contour maps data set is in principle only available for EEA internal use. A public version of the data set may in the future be available, excluding those data sets for which there is any limitation or restriction in their use (beyond acknowledgement).\"@en .\n\n_:cbc69e517e0e116ed799c4a386271b820a00f4dea105320a612ce700d7e66d6c5c a dcat:DataService ;\n    dcterms:conformsTo <http://www.opengeospatial.org/standards/wms> ;\n    dcterms:title \"Dataservice for Noise contours\" ;\n    dcat:endpointDescription <https://noise.discomap.eea.europa.eu/arcgis/services/noiseStoryMap/NoiseContours_air_lnight/ImageServer/WMSServer?request=GetCapabilities&service=WMS> ;\n    dcat:endpointURL <https://noise.discomap.eea.europa.eu/arcgis/services/noiseStoryMap/NoiseContours_air_lnight/ImageServer/WMSServer> .\n\n_:cb72ad18426f7df67156d75ea5e937c02d530ff6b6becad9c4e91e78150757e30b a vcard:Kind,\n        vcard:Organization ;\n    vcard:fn \"European Environment Agency\"@en ;\n    vcard:hasAddress _:cb311d13f4979d71e5feb15f77ae5b1c8776986097d756dc90589498f6e9fa2ff04 ;\n    vcard:hasEmail <mailto:info@eea.europa.eu> ;\n    vcard:hasURL <http://www.eea.europa.eu> .\n\n_:cbdf75baca9bf0f8f6b963d3009413275a3f4eaeaf1d5fbfb4fc5cfcad09d62499 a dcat:Distribution ;\n    dcterms:accessRights <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/INSPIRE_Directive_Article13_1e> ;\n    dcterms:description \"NoiseContours_air_lnight\"@en ;\n    dcterms:format <http://publications.europa.eu/resource/authority/file-type/TIFF> ;\n    dcterms:license _:cb822d85a098ec69f34a2ebdb0ffab47240511da3a401cd418fda2956bfea74d57 ;\n    ns1:representationTechnique <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/grid> ;\n    dcat:accessService _:cbc69e517e0e116ed799c4a386271b820a00f4dea105320a612ce700d7e66d6c5c ;\n    dcat:accessURL <https://noise.discomap.eea.europa.eu/arcgis/services/noiseStoryMap/NoiseContours_air_lnight/ImageServer/WMSServer?request=GetCapabilities&service=WMS> .\n\n",
+                  "graph": "@prefix dcat: <http://www.w3.org/ns/dcat#> .\n@prefix dcterms: <http://purl.org/dc/terms/> .\n@prefix ns1: <http://www.w3.org/ns/adms#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms false ;\n    sh:result [ a sh:ValidationResult ;\n            sh:focusNode _:cb34948e1fb0a38d54x4 ;\n            sh:resultMessage \"Value does not have class rdfs:Resource\" ;\n            sh:resultPath vcard:hasURL ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#vcard:KindShape/73ac04d23d41d598457f7d519aa7fbeb74f18317> ;\n            sh:value <http://www.eea.europa.eu> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode [ a prov:Entity ;\n                    dcterms:description \"See the referenced specification\"@en ;\n                    dcterms:type <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notEvaluated> ] ;\n            sh:resultMessage \"Value does not have class skos:Concept\" ;\n            sh:resultPath dcterms:type ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#prov:EntityShape/d32690f7dac709c60b23d3d622151efa09718db5> ;\n            sh:value <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notEvaluated> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode _:cb34948e1fb0a38d54x3 ;\n            sh:resultMessage \"Value does not have class skos:Concept\" ;\n            sh:resultPath ns1:representationTechnique ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DistributionShape/a016cb765e696433fe29faa313ae6ae2f3f76702> ;\n            sh:value <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/grid> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode _:cb34948e1fb0a38d54x4 ;\n            sh:resultMessage \"Value does not have class vcard:Email\" ;\n            sh:resultPath vcard:hasEmail ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#vcard:KindShape/8cf3e751730442052d1b2174336d21bb838e4aab> ;\n            sh:value <mailto:info@eea.europa.eu> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode <https://some.catalogue/resource/eea_r_3035_10_m_noise-contours-end2017_i_2016_v01_r00> ;\n            sh:resultMessage \"Value does not have class foaf:Agent\" ;\n            sh:resultPath <http://data.europa.eu/930/custodian> ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DatasetShape/79c0c2e1bcab213fd06ca4c1782849db4a11225f> ;\n            sh:value <http://publications.europa.eu/resource/authority/corporate-body/EEA> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode _:cb34948e1fb0a38d54x3 ;\n            sh:resultMessage \"Value does not have class dcterms:RightsStatement\" ;\n            sh:resultPath dcterms:accessRights ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DistributionShape/ee60fdd4b8581460f5fc4077813b8bb3e3d77441> ;\n            sh:value <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/INSPIRE_Directive_Article13_1e> ],\n        [ a sh:ValidationResult ;\n            sh:focusNode [ a prov:Plan ;\n                    prov:wasDerivedFrom <http://data.europa.eu/eli/reg/2010/1089> ] ;\n            sh:resultMessage \"Value does not have class prov:Entity\" ;\n            sh:resultPath prov:wasDerivedFrom ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:ClassConstraintComponent ;\n            sh:sourceShape <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#prov:PlanShape/fc258d438279f03ee4f64dacc19890d4d0b90a3d> ;\n            sh:value <http://data.europa.eu/eli/reg/2010/1089> ] .\n\n_:cb34948e1fb0a38d54x0 a dcterms:LicenseDocument ;\n    rdfs:label \"The full noise contour maps data set is in principle only available for EEA internal use. A public version of the data set may in the future be available, excluding those data sets for which there is any limitation or restriction in their use (beyond acknowledgement).\"@en .\n\n_:cb34948e1fb0a38d54x1 a vcard:Address ;\n    vcard:country-name \"Denmark\" ;\n    vcard:locality \"Copenhagen\" ;\n    vcard:postal-code \"1050\" ;\n    vcard:region \"K\" ;\n    vcard:street-address \"Kongens Nytorv 6\" .\n\n_:cb34948e1fb0a38d54x2 a dcat:DataService ;\n    dcterms:conformsTo <http://www.opengeospatial.org/standards/wms> ;\n    dcterms:title \"Dataservice for Noise contours\" ;\n    dcat:endpointDescription <https://noise.discomap.eea.europa.eu/arcgis/services/noiseStoryMap/NoiseContours_air_lnight/ImageServer/WMSServer?request=GetCapabilities&service=WMS> ;\n    dcat:endpointURL <https://noise.discomap.eea.europa.eu/arcgis/services/noiseStoryMap/NoiseContours_air_lnight/ImageServer/WMSServer> .\n\n_:cb34948e1fb0a38d54x3 a dcat:Distribution ;\n    dcterms:accessRights <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/INSPIRE_Directive_Article13_1e> ;\n    dcterms:description \"NoiseContours_air_lnight\"@en ;\n    dcterms:format <http://publications.europa.eu/resource/authority/file-type/TIFF> ;\n    dcterms:license _:cb34948e1fb0a38d54x0 ;\n    ns1:representationTechnique <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/grid> ;\n    dcat:accessService _:cb34948e1fb0a38d54x2 ;\n    dcat:accessURL <https://noise.discomap.eea.europa.eu/arcgis/services/noiseStoryMap/NoiseContours_air_lnight/ImageServer/WMSServer?request=GetCapabilities&service=WMS> .\n\n_:cb34948e1fb0a38d54x4 a vcard:Kind,\n        vcard:Organization ;\n    vcard:fn \"European Environment Agency\"@en ;\n    vcard:hasAddress _:cb34948e1fb0a38d54x1 ;\n    vcard:hasEmail <mailto:info@eea.europa.eu> ;\n    vcard:hasURL <http://www.eea.europa.eu> .\n\n",
                   "isError": false,
                   "message": "Validation result for https://raw.githubusercontent.com/SEMICeu/GeoDCAT-AP/refs/heads/gh-pages/releases/3.1.0/shacl/geodcat-ap-SHACL.ttl: 7 violations"
                 },
@@ -1256,7 +1250,7 @@
                 {
                   "op": "shacl-result",
                   "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-                  "focusNode": "cb32848b83a85e02c1dd41373706eda1edd58ad7bfffd18640e0b00c34916322679",
+                  "focusNode": "cb284b6cbac52be635x7",
                   "resultPath": "adms:representationTechnique",
                   "sourceConstraintComponent": "http://www.w3.org/ns/shacl#ClassConstraintComponent",
                   "sourceShape": "https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DistributionShape/a016cb765e696433fe29faa313ae6ae2f3f76702",
@@ -1266,12 +1260,12 @@
                   "shaclFile": "https://raw.githubusercontent.com/SEMICeu/GeoDCAT-AP/refs/heads/gh-pages/releases/3.1.0/shacl/geodcat-ap-SHACL.ttl",
                   "isError": true,
                   "severity": "error",
-                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DistributionShape/a016cb765e696433fe29faa313ae6ae2f3f76702>\n  Focus node: _:cb32848b83a85e02c1dd41373706eda1edd58ad7bfffd18640e0b00c34916322679\n  Result path: adms:representationTechnique\n  Value: <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/grid>\n  Message: Value does not have class skos:Concept"
+                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DistributionShape/a016cb765e696433fe29faa313ae6ae2f3f76702>\n  Focus node: _:cb284b6cbac52be635x7\n  Result path: adms:representationTechnique\n  Value: <http://inspire.ec.europa.eu/metadata-codelist/SpatialRepresentationType/grid>\n  Message: Value does not have class skos:Concept"
                 },
                 {
                   "op": "shacl-result",
                   "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-                  "focusNode": "cb32848b83a85e02c1dd41373706eda1edd58ad7bfffd18640e0b00c34916322679",
+                  "focusNode": "cb284b6cbac52be635x7",
                   "resultPath": "dct:accessRights",
                   "sourceConstraintComponent": "http://www.w3.org/ns/shacl#ClassConstraintComponent",
                   "sourceShape": "https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DistributionShape/ee60fdd4b8581460f5fc4077813b8bb3e3d77441",
@@ -1281,12 +1275,12 @@
                   "shaclFile": "https://raw.githubusercontent.com/SEMICeu/GeoDCAT-AP/refs/heads/gh-pages/releases/3.1.0/shacl/geodcat-ap-SHACL.ttl",
                   "isError": true,
                   "severity": "error",
-                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DistributionShape/ee60fdd4b8581460f5fc4077813b8bb3e3d77441>\n  Focus node: _:cb32848b83a85e02c1dd41373706eda1edd58ad7bfffd18640e0b00c34916322679\n  Result path: dct:accessRights\n  Value: <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/INSPIRE_Directive_Article13_1e>\n  Message: Value does not have class dcterms:RightsStatement"
+                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#dcat:DistributionShape/ee60fdd4b8581460f5fc4077813b8bb3e3d77441>\n  Focus node: _:cb284b6cbac52be635x7\n  Result path: dct:accessRights\n  Value: <http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/INSPIRE_Directive_Article13_1e>\n  Message: Value does not have class dcterms:RightsStatement"
                 },
                 {
                   "op": "shacl-result",
                   "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-                  "focusNode": "cb94a2357700d2b5edf2b734f5f866ecb6b6ce38dcb58f4e49f81291a35bd693c6",
+                  "focusNode": "cb284b6cbac52be635x8",
                   "resultPath": "dct:type",
                   "sourceConstraintComponent": "http://www.w3.org/ns/shacl#ClassConstraintComponent",
                   "sourceShape": "https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#prov:EntityShape/d32690f7dac709c60b23d3d622151efa09718db5",
@@ -1296,12 +1290,12 @@
                   "shaclFile": "https://raw.githubusercontent.com/SEMICeu/GeoDCAT-AP/refs/heads/gh-pages/releases/3.1.0/shacl/geodcat-ap-SHACL.ttl",
                   "isError": true,
                   "severity": "error",
-                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#prov:EntityShape/d32690f7dac709c60b23d3d622151efa09718db5>\n  Focus node: _:cb94a2357700d2b5edf2b734f5f866ecb6b6ce38dcb58f4e49f81291a35bd693c6\n  Result path: dct:type\n  Value: <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notEvaluated>\n  Message: Value does not have class skos:Concept"
+                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#prov:EntityShape/d32690f7dac709c60b23d3d622151efa09718db5>\n  Focus node: _:cb284b6cbac52be635x8\n  Result path: dct:type\n  Value: <http://inspire.ec.europa.eu/metadata-codelist/DegreeOfConformity/notEvaluated>\n  Message: Value does not have class skos:Concept"
                 },
                 {
                   "op": "shacl-result",
                   "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-                  "focusNode": "cb5c6cc9ec3015e16a252de26fbbb29a453c7af0285eb7bd9df6a92b3eeeabeaa0",
+                  "focusNode": "cb284b6cbac52be635x9",
                   "resultPath": "prov:wasDerivedFrom",
                   "sourceConstraintComponent": "http://www.w3.org/ns/shacl#ClassConstraintComponent",
                   "sourceShape": "https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#prov:PlanShape/fc258d438279f03ee4f64dacc19890d4d0b90a3d",
@@ -1311,12 +1305,12 @@
                   "shaclFile": "https://raw.githubusercontent.com/SEMICeu/GeoDCAT-AP/refs/heads/gh-pages/releases/3.1.0/shacl/geodcat-ap-SHACL.ttl",
                   "isError": true,
                   "severity": "error",
-                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#prov:PlanShape/fc258d438279f03ee4f64dacc19890d4d0b90a3d>\n  Focus node: _:cb5c6cc9ec3015e16a252de26fbbb29a453c7af0285eb7bd9df6a92b3eeeabeaa0\n  Result path: prov:wasDerivedFrom\n  Value: <http://data.europa.eu/eli/reg/2010/1089>\n  Message: Value does not have class prov:Entity"
+                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#prov:PlanShape/fc258d438279f03ee4f64dacc19890d4d0b90a3d>\n  Focus node: _:cb284b6cbac52be635x9\n  Result path: prov:wasDerivedFrom\n  Value: <http://data.europa.eu/eli/reg/2010/1089>\n  Message: Value does not have class prov:Entity"
                 },
                 {
                   "op": "shacl-result",
                   "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-                  "focusNode": "cb1853c86a7f6ca8fb98dec18e380592aa6e73334169e934409d8be8b4dc7267c6c",
+                  "focusNode": "cb284b6cbac52be635x6",
                   "resultPath": "vcard:hasURL",
                   "sourceConstraintComponent": "http://www.w3.org/ns/shacl#ClassConstraintComponent",
                   "sourceShape": "https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#vcard:KindShape/73ac04d23d41d598457f7d519aa7fbeb74f18317",
@@ -1326,12 +1320,12 @@
                   "shaclFile": "https://raw.githubusercontent.com/SEMICeu/GeoDCAT-AP/refs/heads/gh-pages/releases/3.1.0/shacl/geodcat-ap-SHACL.ttl",
                   "isError": true,
                   "severity": "error",
-                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#vcard:KindShape/73ac04d23d41d598457f7d519aa7fbeb74f18317>\n  Focus node: _:cb1853c86a7f6ca8fb98dec18e380592aa6e73334169e934409d8be8b4dc7267c6c\n  Result path: vcard:hasURL\n  Value: <http://www.eea.europa.eu>\n  Message: Value does not have class rdfs:Resource"
+                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#vcard:KindShape/73ac04d23d41d598457f7d519aa7fbeb74f18317>\n  Focus node: _:cb284b6cbac52be635x6\n  Result path: vcard:hasURL\n  Value: <http://www.eea.europa.eu>\n  Message: Value does not have class rdfs:Resource"
                 },
                 {
                   "op": "shacl-result",
                   "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-                  "focusNode": "cb1853c86a7f6ca8fb98dec18e380592aa6e73334169e934409d8be8b4dc7267c6c",
+                  "focusNode": "cb284b6cbac52be635x6",
                   "resultPath": "vcard:hasEmail",
                   "sourceConstraintComponent": "http://www.w3.org/ns/shacl#ClassConstraintComponent",
                   "sourceShape": "https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#vcard:KindShape/8cf3e751730442052d1b2174336d21bb838e4aab",
@@ -1341,7 +1335,7 @@
                   "shaclFile": "https://raw.githubusercontent.com/SEMICeu/GeoDCAT-AP/refs/heads/gh-pages/releases/3.1.0/shacl/geodcat-ap-SHACL.ttl",
                   "isError": true,
                   "severity": "error",
-                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#vcard:KindShape/8cf3e751730442052d1b2174336d21bb838e4aab>\n  Focus node: _:cb1853c86a7f6ca8fb98dec18e380592aa6e73334169e934409d8be8b4dc7267c6c\n  Result path: vcard:hasEmail\n  Value: <mailto:info@eea.europa.eu>\n  Message: Value does not have class vcard:Email"
+                  "message": "Violation (sh:ClassConstraintComponent):\n  Source shape: <https://semiceu.github.io/GeoDCAT-AP/releases/3.1.0#vcard:KindShape/8cf3e751730442052d1b2174336d21bb838e4aab>\n  Focus node: _:cb284b6cbac52be635x6\n  Result path: vcard:hasEmail\n  Value: <mailto:info@eea.europa.eu>\n  Message: Value does not have class vcard:Email"
                 },
                 {
                   "shaclFile": "https://raw.githubusercontent.com/SEMICeu/GeoDCAT-AP/refs/heads/gh-pages/releases/3.1.0/shacl/geodcat-ap-SHACL.ttl",
@@ -1556,10 +1550,10 @@
       "globalErrors": {
         "SHACL": {
           "exception": "ReportableRuntimeError",
-          "errorMessage": "'https://semiceu.github.io/DCAT-AP/releases/3.0.1#dcat:DataServiceShape/dc08f4dca4377fade57f89454e3fa06a8389d314' exists but is not a well-formed SHACL PropertyShape. Ensure it has the correct type (sh:PropertyShape) and all required properties.",
+          "errorMessage": "'https://semiceu.github.io/DCAT-AP/releases/3.0.1#dcat:DataServiceShape/eb3ac4e4fdde2e2588a9502c5956060a18c5c99f' exists but is not a well-formed SHACL PropertyShape. Ensure it has the correct type (sh:PropertyShape) and all required properties.",
           "shaclFile": "https://raw.githubusercontent.com/SEMICeu/DCAT-AP/refs/heads/master/releases/3.0.1/shacl/dcat-ap-SHACL.ttl",
           "isError": true,
-          "message": "Error running SHACL validation for https://raw.githubusercontent.com/SEMICeu/DCAT-AP/refs/heads/master/releases/3.0.1/shacl/dcat-ap-SHACL.ttl: 'https://semiceu.github.io/DCAT-AP/releases/3.0.1#dcat:DataServiceShape/dc08f4dca4377fade57f89454e3fa06a8389d314' exists but is not a well-formed SHACL PropertyShape. Ensure it has the correct type (sh:PropertyShape) and all required properties."
+          "message": "Error running SHACL validation for https://raw.githubusercontent.com/SEMICeu/DCAT-AP/refs/heads/master/releases/3.0.1/shacl/dcat-ap-SHACL.ttl: 'https://semiceu.github.io/DCAT-AP/releases/3.0.1#dcat:DataServiceShape/eb3ac4e4fdde2e2588a9502c5956060a18c5c99f' exists but is not a well-formed SHACL PropertyShape. Ensure it has the correct type (sh:PropertyShape) and all required properties."
         }
       },
       "hasWarnings": false,
@@ -1769,7 +1763,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/prov-o\n - https://www.w3.org/ns/dcat3.ttl"
+                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl\n - https://www.w3.org/ns/prov-o"
                 },
                 {
                   "op": "shacl-report",
@@ -2065,7 +2059,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/prov-o\n - https://www.w3.org/ns/dcat3.ttl"
+                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl\n - https://www.w3.org/ns/prov-o"
                 },
                 {
                   "op": "shacl-report",
@@ -2363,7 +2357,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/prov-o\n - https://www.w3.org/ns/dcat3.ttl"
+                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl\n - https://www.w3.org/ns/prov-o"
                 },
                 {
                   "op": "shacl-report",
@@ -2672,7 +2666,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://www.w3.org/ns/prov-o\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl"
+                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl\n - https://www.w3.org/ns/prov-o"
                 },
                 {
                   "op": "shacl-report",
@@ -2979,7 +2973,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/prov-o\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl"
+                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl\n - https://www.w3.org/ns/prov-o"
                 },
                 {
                   "op": "shacl-report",
@@ -3319,7 +3313,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/prov-o\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl"
+                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl\n - https://www.w3.org/ns/prov-o"
                 },
                 {
                   "op": "shacl-report",
@@ -3674,7 +3668,7 @@
               "entries": [
                 {
                   "isError": false,
-                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/prov-o\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/extensions/accuracy-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat3.ttl"
+                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/extensions/accuracy-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl\n - https://www.w3.org/ns/prov-o"
                 },
                 {
                   "op": "shacl-report",
@@ -4086,7 +4080,7 @@
                 },
                 {
                   "isError": false,
-                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/extensions/eo-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/prov-o\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl"
+                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/extensions/eo-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl\n - https://www.w3.org/ns/prov-o"
                 },
                 {
                   "op": "shacl-report",
@@ -4464,7 +4458,7 @@
                 },
                 {
                   "isError": false,
-                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/extensions/eo-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://www.w3.org/ns/prov-o\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl"
+                  "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl\n - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/extensions/eo-ontology/ontology.ttl\n - https://www.w3.org/ns/dcat2.ttl\n - https://www.w3.org/ns/dcat3.ttl\n - https://www.w3.org/ns/prov-o"
                 },
                 {
                   "op": "shacl-report",
