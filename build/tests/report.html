@@ -72,9 +72,9 @@
     <body>
         <div class="container">
             <h1 class="title">Building blocks validation report</h1>
-            <small class="datetime">Generated at 2026-12-22T03:31:52.023438+00:00</small>
+            <small class="datetime">Generated at 2026-12-25T03:32:07.441234+00:00</small>
                 <p class="summary fw-semibold text-danger">
-                    Number of passing building blocks: 13 / 15 (86.67%)
+                    Number of passing building blocks: 10 / 15 (66.67%)
                 </p>
             <div class="text-end small" id="expand-collapse">
                 <a href="#" class="expand-all">Expand all</a>
@@ -798,7 +798,7 @@
                                                     </div>
                                                 </div>
                                                 <div class="card-text text-danger">
-                                                        <div class="font-monospace entry-message section-shacl">Error running SHACL validation for https://raw.githubusercontent.com/SEMICeu/DCAT-AP/refs/heads/master/releases/3.0.1/shacl/dcat-ap-SHACL.ttl: &#x27;https://semiceu.github.io/DCAT-AP/releases/3.0.1#dcat:DataServiceShape/dc08f4dca4377fade57f89454e3fa06a8389d314&#x27; exists but is not a well-formed SHACL PropertyShape. Ensure it has the correct type (sh:PropertyShape) and all required properties.</div>
+                                                        <div class="font-monospace entry-message section-shacl">Error running SHACL validation for https://raw.githubusercontent.com/SEMICeu/DCAT-AP/refs/heads/master/releases/3.0.1/shacl/dcat-ap-SHACL.ttl: &#x27;https://semiceu.github.io/DCAT-AP/releases/3.0.1#dcat:DataServiceShape/eb3ac4e4fdde2e2588a9502c5956060a18c5c99f&#x27; exists but is not a well-formed SHACL PropertyShape. Ensure it has the correct type (sh:PropertyShape) and all required properties.</div>
                                                 </div>
                                             </div>
                                         </div>
@@ -1930,7 +1930,7 @@ On instance:
                         </div>
                         <div class="accordion-item bblock-report" data-bblock-id="ogc.geo.geodcat.stac.geodcat-stac-collection" id="bblock-ogc.geo.geodcat.stac.geodcat-stac-collection">
                             <h2 class="accordion-header bblock-title anchor-container">
-                                <button class="accordion-button collapsed" type="button"
+                                <button class="accordion-button " type="button"
                                     data-bs-toggle="collapse"
                                     data-bs-target="#bblock-collapse-ogc\.geo\.geodcat\.stac\.geodcat-stac-collection">
                                     <div class="flex-fill">
@@ -1939,16 +1939,16 @@ On instance:
                                         <a class="anchor" href="#bblock-ogc.geo.geodcat.stac.geodcat-stac-collection">¶</a>
                                     </div>
 
-                                    <span class="badge text-bg-success me-2">
-                                            Passed
-                                            (100% passed)
+                                    <span class="badge text-bg-danger me-2">
+                                            Tests Failed
+                                            (50% passed)
                                     </span>
                                 </button>
                             </h2>
-                            <div class="accordion-collapse collapse " id="bblock-collapse-ogc.geo.geodcat.stac.geodcat-stac-collection">
+                            <div class="accordion-collapse collapse show" id="bblock-collapse-ogc.geo.geodcat.stac.geodcat-stac-collection">
                                 <div class="accordion-body">
-                                        <p class="summary fw-semibold text-success">
-                                            Test passed: 1 / 1
+                                        <p class="summary fw-semibold text-danger">
+                                            Test passed: 1 / 2
                                         </p>
                                         <div class="card mb-2 validation-item " id="item-ogc.geo.geodcat.stac.geodcat-stac-collection-1">
                                             <div class="card-body">
@@ -1960,126 +1960,53 @@ On instance:
                                                         <i class="bi bi-caret-right-fill caret"></i>
                                                         Details
                                                     </button>
+                                                    <a href="../annotated/geo/geodcat/stac/geodcat-stac-collection/context.jsonld" target="_blank">context.jsonld</a>
+                                                    <span class="badge bg-secondary jsonld_context">Jsonld context</span>
+                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.geodcat-stac-collection-1">¶</a>
+                                                    <div class="float-end">
+                                                            <span class="badge text-bg-danger me-2">Failed</span>
+                                                    </div>
+                                                </div>
+                                                <div class="card-text mt-2 validation-text collapse" id="uid-13">
+                                                    <div class="validation-text-inner">
+                                                                    <div class="font-monospace subsection-title mt-2">JSON-LD</div>
+                                                                
+                                                                    
+                                                                    
+                                                                    <div class="font-monospace entry-message section-json_ld text-danger">Error generating or validating JSON-LD context: Error resolving reference http://json-schema.org/draft-07/schema from https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/collection/schema.yaml: Error loading schema from schema source &quot;http://json-schema.org/draft-07/schema&quot;</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card mb-2 validation-item " id="item-ogc.geo.geodcat.stac.geodcat-stac-collection-2">
+                                            <div class="card-body">
+                                                <div class="card-title mb-0 anchor-container">
+                                                    <button type="button" class="btn btn-sm btn-primary collapsed"
+                                                            data-bs-toggle="collapse" data-bs-target="#uid-14"
+                                                            aria-expanded="false" aria-controls="uid-14"
+                                                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                                        <i class="bi bi-caret-right-fill caret"></i>
+                                                        Details
+                                                    </button>
                                                     <a href="https://raw.githubusercontent.com/radiantearth/stac-spec/master/examples/collection.json" target="_blank">example_1_1.json</a>
                                                     <span class="badge bg-secondary example">Example</span>
-                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.geodcat-stac-collection-1">¶</a>
+                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.geodcat-stac-collection-2">¶</a>
                                                     <div class="float-end">
                                                             <span class="badge text-bg-success me-2">Passed</span>
                                                     </div>
                                                 </div>
-                                                <div class="card-text mt-2 validation-text collapse" id="uid-13">
+                                                <div class="card-text mt-2 validation-text collapse" id="uid-14">
                                                     <div class="validation-text-inner">
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-files ">Using https://raw.githubusercontent.com/radiantearth/stac-spec/master/examples/collection.json from examples</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
-                                                                    <div class="font-monospace subsection-title mt-2">SHACL</div>
-                                                                
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl
- - https://www.w3.org/ns/dcat2.ttl
- - https://www.w3.org/ns/dcat3.ttl
- - https://www.w3.org/ns/prov-o</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/components/assets-ontology/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/components/assets-ontology/shapes.shacl:
- - Shape assets:RolesShape: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/core-ontology/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/core-ontology/shapes.shacl:
- - Shape stac:AssetShape: *none*
- - Shape stac:CatalogShape: *none*
- - Shape stac:CollectionShape: *none*
- - Shape stac:ItemShape: *none*
- - Shape stac:LinkShape: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
-</div>
                                                     </div>
                                                 </div>
                                             </div>
@@ -2113,8 +2040,8 @@ On instance:
                                             <div class="card-body">
                                                 <div class="card-title mb-0 anchor-container">
                                                     <button type="button" class="btn btn-sm btn-primary collapsed"
-                                                            data-bs-toggle="collapse" data-bs-target="#uid-14"
-                                                            aria-expanded="false" aria-controls="uid-14"
+                                                            data-bs-toggle="collapse" data-bs-target="#uid-15"
+                                                            aria-expanded="false" aria-controls="uid-15"
                                                             style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
                                                         <i class="bi bi-caret-right-fill caret"></i>
                                                         Details
@@ -2126,7 +2053,7 @@ On instance:
                                                             <span class="badge text-bg-success me-2">Passed</span>
                                                     </div>
                                                 </div>
-                                                <div class="card-text mt-2 validation-text collapse" id="uid-14">
+                                                <div class="card-text mt-2 validation-text collapse" id="uid-15">
                                                     <div class="validation-text-inner">
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
@@ -2268,8 +2195,8 @@ On instance:
                                             <div class="card-body">
                                                 <div class="card-title mb-0 anchor-container">
                                                     <button type="button" class="btn btn-sm btn-primary collapsed"
-                                                            data-bs-toggle="collapse" data-bs-target="#uid-15"
-                                                            aria-expanded="false" aria-controls="uid-15"
+                                                            data-bs-toggle="collapse" data-bs-target="#uid-16"
+                                                            aria-expanded="false" aria-controls="uid-16"
                                                             style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
                                                         <i class="bi bi-caret-right-fill caret"></i>
                                                         Details
@@ -2281,7 +2208,7 @@ On instance:
                                                             <span class="badge text-bg-success me-2">Passed</span>
                                                     </div>
                                                 </div>
-                                                <div class="card-text mt-2 validation-text collapse" id="uid-15">
+                                                <div class="card-text mt-2 validation-text collapse" id="uid-16">
                                                     <div class="validation-text-inner">
                                                                     <div class="font-monospace subsection-title mt-2">Files</div>
                                                                 
@@ -2424,7 +2351,7 @@ On instance:
                         </div>
                         <div class="accordion-item bblock-report" data-bblock-id="ogc.geo.geodcat.stac.extensions.geodcat-stac-accuracy" id="bblock-ogc.geo.geodcat.stac.extensions.geodcat-stac-accuracy">
                             <h2 class="accordion-header bblock-title anchor-container">
-                                <button class="accordion-button collapsed" type="button"
+                                <button class="accordion-button " type="button"
                                     data-bs-toggle="collapse"
                                     data-bs-target="#bblock-collapse-ogc\.geo\.geodcat\.stac\.extensions\.geodcat-stac-accuracy">
                                     <div class="flex-fill">
@@ -2433,213 +2360,18 @@ On instance:
                                         <a class="anchor" href="#bblock-ogc.geo.geodcat.stac.extensions.geodcat-stac-accuracy">¶</a>
                                     </div>
 
-                                    <span class="badge text-bg-success me-2">
-                                            Passed
-                                            (100% passed)
+                                    <span class="badge text-bg-danger me-2">
+                                            Tests Failed
+                                            (50% passed)
                                     </span>
                                 </button>
                             </h2>
-                            <div class="accordion-collapse collapse " id="bblock-collapse-ogc.geo.geodcat.stac.extensions.geodcat-stac-accuracy">
+                            <div class="accordion-collapse collapse show" id="bblock-collapse-ogc.geo.geodcat.stac.extensions.geodcat-stac-accuracy">
                                 <div class="accordion-body">
-                                        <p class="summary fw-semibold text-success">
-                                            Test passed: 1 / 1
+                                        <p class="summary fw-semibold text-danger">
+                                            Test passed: 1 / 2
                                         </p>
                                         <div class="card mb-2 validation-item " id="item-ogc.geo.geodcat.stac.extensions.geodcat-stac-accuracy-1">
-                                            <div class="card-body">
-                                                <div class="card-title mb-0 anchor-container">
-                                                    <button type="button" class="btn btn-sm btn-primary collapsed"
-                                                            data-bs-toggle="collapse" data-bs-target="#uid-16"
-                                                            aria-expanded="false" aria-controls="uid-16"
-                                                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
-                                                        <i class="bi bi-caret-right-fill caret"></i>
-                                                        Details
-                                                    </button>
-                                                    <a href="https://raw.githubusercontent.com/stac-extensions/accuracy/main/examples/item.json" target="_blank">example_1_1.json</a>
-                                                    <span class="badge bg-secondary example">Example</span>
-                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.extensions.geodcat-stac-accuracy-1">¶</a>
-                                                    <div class="float-end">
-                                                            <span class="badge text-bg-success me-2">Passed</span>
-                                                    </div>
-                                                </div>
-                                                <div class="card-text mt-2 validation-text collapse" id="uid-16">
-                                                    <div class="validation-text-inner">
-                                                                    <div class="font-monospace subsection-title mt-2">Files</div>
-                                                                
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">Using https://raw.githubusercontent.com/stac-extensions/accuracy/main/examples/item.json from examples</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
-                                                                    <div class="font-monospace subsection-title mt-2">JSON Schema</div>
-                                                                
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
-                                                                    <div class="font-monospace subsection-title mt-2">SHACL</div>
-                                                                
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/extensions/accuracy-ontology/ontology.ttl
- - https://www.w3.org/ns/dcat2.ttl
- - https://www.w3.org/ns/dcat3.ttl
- - https://www.w3.org/ns/prov-o</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/components/assets-ontology/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/components/assets-ontology/shapes.shacl:
- - Shape assets:RolesShape: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/core-ontology/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/core-ontology/shapes.shacl:
- - Shape stac:AssetShape: *none*
- - Shape stac:CatalogShape: *none*
- - Shape stac:CollectionShape: *none*
- - Shape stac:ItemShape: *none*
- - Shape stac:LinkShape: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/extensions/accuracy-ontology/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/extensions/accuracy-ontology/shapes.shacl:
- - Shape accuracy:GeometricRmseShape: &lt;https://example.com/stac/accuracy/example-1/item&gt;
- - Shape accuracy:GeometricXBiasShape: &lt;https://example.com/stac/accuracy/example-1/item&gt;
- - Shape accuracy:GeometricXStddevShape: &lt;https://example.com/stac/accuracy/example-1/item&gt;
- - Shape accuracy:GeometricYBiasShape: &lt;https://example.com/stac/accuracy/example-1/item&gt;
- - Shape accuracy:GeometricYStddevShape: &lt;https://example.com/stac/accuracy/example-1/item&gt;
- - Shape accuracy:MeasurementAbsoluteShape: &lt;https://example.com/stac/accuracy/example-1/item&gt;
- - Shape accuracy:MeasurementRelativeShape: &lt;https://example.com/stac/accuracy/example-1/item&gt;
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-ogcapi-records/_sources/v1/schemas/linkTemplate/rules.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-ogcapi-records/_sources/v1/schemas/linkTemplate/rules.shacl:
- - Shape rec:testAllVarsInTemplate: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
- - Shape geojson:FeatureShape: &lt;https://example.com/stac/accuracy/example-1/item&gt;
- - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape geojson:GeometryShape: *none*
- - Shape geojson:LinkShape: *none*
-</div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item bblock-report" data-bblock-id="ogc.geo.geodcat.stac.extensions.geodcat-stac-eo" id="bblock-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo">
-                            <h2 class="accordion-header bblock-title anchor-container">
-                                <button class="accordion-button collapsed" type="button"
-                                    data-bs-toggle="collapse"
-                                    data-bs-target="#bblock-collapse-ogc\.geo\.geodcat\.stac\.extensions\.geodcat-stac-eo">
-                                    <div class="flex-fill">
-                                        GeoDCAT profile of STAC Electro-Optical extension
-                                        <small class="ms-2 bblock-id">ogc.geo.geodcat.stac.extensions.geodcat-stac-eo</small>
-                                        <a class="anchor" href="#bblock-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo">¶</a>
-                                    </div>
-
-                                    <span class="badge text-bg-success me-2">
-                                            Passed
-                                            (100% passed)
-                                    </span>
-                                </button>
-                            </h2>
-                            <div class="accordion-collapse collapse " id="bblock-collapse-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo">
-                                <div class="accordion-body">
-                                        <p class="summary fw-semibold text-success">
-                                            Test passed: 2 / 2
-                                        </p>
-                                        <div class="card mb-2 validation-item " id="item-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo-1">
                                             <div class="card-body">
                                                 <div class="card-title mb-0 anchor-container">
                                                     <button type="button" class="btn btn-sm btn-primary collapsed"
@@ -2649,172 +2381,25 @@ On instance:
                                                         <i class="bi bi-caret-right-fill caret"></i>
                                                         Details
                                                     </button>
-                                                    <a href="https://raw.githubusercontent.com/stac-extensions/eo/main/examples/collection.json" target="_blank">example_1_1.json</a>
-                                                    <span class="badge bg-secondary example">Example</span>
-                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo-1">¶</a>
+                                                    <a href="../annotated/geo/geodcat/stac/extensions/geodcat-stac-accuracy/context.jsonld" target="_blank">context.jsonld</a>
+                                                    <span class="badge bg-secondary jsonld_context">Jsonld context</span>
+                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.extensions.geodcat-stac-accuracy-1">¶</a>
                                                     <div class="float-end">
-                                                            <span class="badge text-bg-success me-2">Passed</span>
+                                                            <span class="badge text-bg-danger me-2">Failed</span>
                                                     </div>
                                                 </div>
                                                 <div class="card-text mt-2 validation-text collapse" id="uid-17">
                                                     <div class="validation-text-inner">
-                                                                    <div class="font-monospace subsection-title mt-2">Files</div>
+                                                                    <div class="font-monospace subsection-title mt-2">JSON-LD</div>
                                                                 
                                                                     
                                                                     
-                                                                    <div class="font-monospace entry-message section-files ">Using https://raw.githubusercontent.com/stac-extensions/eo/main/examples/collection.json from examples</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">Output JSON-LD example_1_1.jsonld created</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_1_1.ttl created</div>
-                                                                    <div class="font-monospace subsection-title mt-2">JSON Schema</div>
-                                                                
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
-                                                                    <div class="font-monospace subsection-title mt-2">SHACL</div>
-                                                                
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Error processing closure source ../eo-ontology/skos.ttl: [Errno 2] No such file or directory: &#x27;/eo-ontology/skos.ttl&#x27; - SHACL validation will run against an incomplete closure graph</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Error processing closure source skos.ttl: [Errno 2] No such file or directory: &#x27;/github/skos.ttl&#x27; - SHACL validation will run against an incomplete closure graph</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/extensions/eo-ontology/ontology.ttl
- - https://www.w3.org/ns/dcat2.ttl
- - https://www.w3.org/ns/dcat3.ttl
- - https://www.w3.org/ns/prov-o</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/components/assets-ontology/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/components/assets-ontology/shapes.shacl:
- - Shape assets:RolesShape: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/core-ontology/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/core-ontology/shapes.shacl:
- - Shape stac:AssetShape: *none*
- - Shape stac:CatalogShape: *none*
- - Shape stac:CollectionShape: *none*
- - Shape stac:ItemShape: *none*
- - Shape stac:LinkShape: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/extensions/eo-ontology/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/extensions/eo-ontology/shapes.shacl:
- - Shape eo:CenterWavelengthShape: *none*
- - Shape eo:CloudCoverShape: *none*
- - Shape eo:CommonNameShape: *none*
- - Shape eo:FullWidthHalfMaxShape: *none*
- - Shape eo:SnowCoverShape: *none*
- - Shape eo:SolarIlluminationShape: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-ogcapi-records/_sources/v1/schemas/linkTemplate/rules.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-ogcapi-records/_sources/v1/schemas/linkTemplate/rules.shacl:
- - Shape rec:testAllVarsInTemplate: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
- - Shape geojson:FeatureShape: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape geojson:GeometryShape: *none*
- - Shape geojson:LinkShape: *none*
-</div>
+                                                                    <div class="font-monospace entry-message section-json_ld text-danger">Error generating or validating JSON-LD context: Error resolving reference http://json-schema.org/draft-07/schema from https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/collection/schema.yaml: Error loading schema from schema source &quot;http://json-schema.org/draft-07/schema&quot;</div>
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="card mb-2 validation-item " id="item-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo-2">
+                                        <div class="card mb-2 validation-item " id="item-ogc.geo.geodcat.stac.extensions.geodcat-stac-accuracy-2">
                                             <div class="card-body">
                                                 <div class="card-title mb-0 anchor-container">
                                                     <button type="button" class="btn btn-sm btn-primary collapsed"
@@ -2824,9 +2409,9 @@ On instance:
                                                         <i class="bi bi-caret-right-fill caret"></i>
                                                         Details
                                                     </button>
-                                                    <a href="https://raw.githubusercontent.com/stac-extensions/eo/main/examples/item.json" target="_blank">example_2_1.json</a>
+                                                    <a href="https://raw.githubusercontent.com/stac-extensions/accuracy/main/examples/item.json" target="_blank">example_1_1.json</a>
                                                     <span class="badge bg-secondary example">Example</span>
-                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo-2">¶</a>
+                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.extensions.geodcat-stac-accuracy-2">¶</a>
                                                     <div class="float-end">
                                                             <span class="badge text-bg-success me-2">Passed</span>
                                                     </div>
@@ -2837,154 +2422,131 @@ On instance:
                                                                 
                                                                     
                                                                     
-                                                                    <div class="font-monospace entry-message section-files ">Using https://raw.githubusercontent.com/stac-extensions/eo/main/examples/item.json from examples</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">JSON-LD context is present - uplifting</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">Output JSON-LD example_2_1.jsonld created</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-files ">Output Turtle example_2_1.ttl created</div>
+                                                                    <div class="font-monospace entry-message section-files ">Using https://raw.githubusercontent.com/stac-extensions/accuracy/main/examples/item.json from examples</div>
                                                                     <div class="font-monospace subsection-title mt-2">JSON Schema</div>
                                                                 
                                                                     
                                                                     
                                                                     <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
-                                                                    <div class="font-monospace subsection-title mt-2">SHACL</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bblock-report" data-bblock-id="ogc.geo.geodcat.stac.extensions.geodcat-stac-eo" id="bblock-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo">
+                            <h2 class="accordion-header bblock-title anchor-container">
+                                <button class="accordion-button " type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#bblock-collapse-ogc\.geo\.geodcat\.stac\.extensions\.geodcat-stac-eo">
+                                    <div class="flex-fill">
+                                        GeoDCAT profile of STAC Electro-Optical extension
+                                        <small class="ms-2 bblock-id">ogc.geo.geodcat.stac.extensions.geodcat-stac-eo</small>
+                                        <a class="anchor" href="#bblock-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo">¶</a>
+                                    </div>
+
+                                    <span class="badge text-bg-danger me-2">
+                                            Tests Failed
+                                            (66.67% passed)
+                                    </span>
+                                </button>
+                            </h2>
+                            <div class="accordion-collapse collapse show" id="bblock-collapse-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo">
+                                <div class="accordion-body">
+                                        <p class="summary fw-semibold text-danger">
+                                            Test passed: 2 / 3
+                                        </p>
+                                        <div class="card mb-2 validation-item " id="item-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo-1">
+                                            <div class="card-body">
+                                                <div class="card-title mb-0 anchor-container">
+                                                    <button type="button" class="btn btn-sm btn-primary collapsed"
+                                                            data-bs-toggle="collapse" data-bs-target="#uid-19"
+                                                            aria-expanded="false" aria-controls="uid-19"
+                                                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                                        <i class="bi bi-caret-right-fill caret"></i>
+                                                        Details
+                                                    </button>
+                                                    <a href="../annotated/geo/geodcat/stac/extensions/geodcat-stac-eo/context.jsonld" target="_blank">context.jsonld</a>
+                                                    <span class="badge bg-secondary jsonld_context">Jsonld context</span>
+                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo-1">¶</a>
+                                                    <div class="float-end">
+                                                            <span class="badge text-bg-danger me-2">Failed</span>
+                                                    </div>
+                                                </div>
+                                                <div class="card-text mt-2 validation-text collapse" id="uid-19">
+                                                    <div class="validation-text-inner">
+                                                                    <div class="font-monospace subsection-title mt-2">JSON-LD</div>
                                                                 
                                                                     
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Error processing closure source ../eo-ontology/skos.ttl: [Errno 2] No such file or directory: &#x27;/eo-ontology/skos.ttl&#x27; - SHACL validation will run against an incomplete closure graph</div>
+                                                                    <div class="font-monospace entry-message section-json_ld text-danger">Error generating or validating JSON-LD context: Error resolving reference http://json-schema.org/draft-07/schema from https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/collection/schema.yaml: Error loading schema from schema source &quot;http://json-schema.org/draft-07/schema&quot;</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card mb-2 validation-item " id="item-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo-2">
+                                            <div class="card-body">
+                                                <div class="card-title mb-0 anchor-container">
+                                                    <button type="button" class="btn btn-sm btn-primary collapsed"
+                                                            data-bs-toggle="collapse" data-bs-target="#uid-20"
+                                                            aria-expanded="false" aria-controls="uid-20"
+                                                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                                        <i class="bi bi-caret-right-fill caret"></i>
+                                                        Details
+                                                    </button>
+                                                    <a href="https://raw.githubusercontent.com/stac-extensions/eo/main/examples/collection.json" target="_blank">example_1_1.json</a>
+                                                    <span class="badge bg-secondary example">Example</span>
+                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo-2">¶</a>
+                                                    <div class="float-end">
+                                                            <span class="badge text-bg-success me-2">Passed</span>
+                                                    </div>
+                                                </div>
+                                                <div class="card-text mt-2 validation-text collapse" id="uid-20">
+                                                    <div class="validation-text-inner">
+                                                                    <div class="font-monospace subsection-title mt-2">Files</div>
+                                                                
                                                                     
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Error processing closure source skos.ttl: [Errno 2] No such file or directory: &#x27;/github/skos.ttl&#x27; - SHACL validation will run against an incomplete closure graph</div>
+                                                                    <div class="font-monospace entry-message section-files ">Using https://raw.githubusercontent.com/stac-extensions/eo/main/examples/collection.json from examples</div>
+                                                                    <div class="font-monospace subsection-title mt-2">JSON Schema</div>
+                                                                
                                                                     
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - https://ogcincubator.github.io/bblocks-ogcapi-records/build/annotated/api/records/records-ontology/ontology.ttl
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/components/assets-ontology/ontology.ttl
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/core-ontology/ontology.ttl
- - https://ogcincubator.github.io/bblocks-stac/build/annotated/contrib/stac/extensions/eo-ontology/ontology.ttl
- - https://www.w3.org/ns/dcat2.ttl
- - https://www.w3.org/ns/dcat3.ttl
- - https://www.w3.org/ns/prov-o</div>
+                                                                    <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card mb-2 validation-item " id="item-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo-3">
+                                            <div class="card-body">
+                                                <div class="card-title mb-0 anchor-container">
+                                                    <button type="button" class="btn btn-sm btn-primary collapsed"
+                                                            data-bs-toggle="collapse" data-bs-target="#uid-21"
+                                                            aria-expanded="false" aria-controls="uid-21"
+                                                            style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                                        <i class="bi bi-caret-right-fill caret"></i>
+                                                        Details
+                                                    </button>
+                                                    <a href="https://raw.githubusercontent.com/stac-extensions/eo/main/examples/item.json" target="_blank">example_2_1.json</a>
+                                                    <span class="badge bg-secondary example">Example</span>
+                                                    <a class="anchor" href="#item-ogc.geo.geodcat.stac.extensions.geodcat-stac-eo-3">¶</a>
+                                                    <div class="float-end">
+                                                            <span class="badge text-bg-success me-2">Passed</span>
+                                                    </div>
+                                                </div>
+                                                <div class="card-text mt-2 validation-text collapse" id="uid-21">
+                                                    <div class="validation-text-inner">
+                                                                    <div class="font-monospace subsection-title mt-2">Files</div>
+                                                                
                                                                     
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/components/assets-ontology/shapes.shacl: no results</div>
+                                                                    <div class="font-monospace entry-message section-files ">Using https://raw.githubusercontent.com/stac-extensions/eo/main/examples/item.json from examples</div>
+                                                                    <div class="font-monospace subsection-title mt-2">JSON Schema</div>
+                                                                
                                                                     
                                                                     
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/components/assets-ontology/shapes.shacl:
- - Shape assets:RolesShape: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/core-ontology/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/core-ontology/shapes.shacl:
- - Shape stac:AssetShape: *none*
- - Shape stac:CatalogShape: *none*
- - Shape stac:CollectionShape: *none*
- - Shape stac:ItemShape: *none*
- - Shape stac:LinkShape: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl:
- - Shape &lt;https://www.ogc.org/rules/prov/#Activity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Bundle-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Collection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#EmptyCollection-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#End-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Entity-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Generation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#InstantaneousEvent-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Invalidation-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Plan-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Start-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#Usage-shape&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-actedOnBehalfOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-activity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-agent&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-alternateOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-atLocation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-entity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-generated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadActivity&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadMember&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPlan&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadRole&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-hadUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-influencer&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-invalidated&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAssociation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedAttribution&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedCommunication&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDelegation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedDerivation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedEnd&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedGeneration&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInfluence&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedInvalidation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedPrimarySource&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedQuotation&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedRevision&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedStart&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-qualifiedUsage&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-specializationOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-used&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAssociatedWith&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasAttributedTo&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasDerivedFrom&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasEndedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasGeneratedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInfluencedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInformedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasInvalidatedBy&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasQuotedFrom&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasRevisionOf&gt;: *none*
- - Shape &lt;https://www.ogc.org/rules/prov/#prop-wasStartedBy&gt;: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-stac/_sources/extensions/eo-ontology/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-stac/_sources/extensions/eo-ontology/shapes.shacl:
- - Shape eo:CenterWavelengthShape: &lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands
- - Shape eo:CloudCoverShape: &lt;https://example.com/stac/raster/example-1/20201211_223832_CS2&gt;,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;
- - Shape eo:CommonNameShape: &lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands
- - Shape eo:FullWidthHalfMaxShape: &lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands
- - Shape eo:SnowCoverShape: &lt;https://example.com/stac/raster/example-1/20201211_223832_CS2&gt;
- - Shape eo:SolarIlluminationShape: &lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands,&lt;https://storage.googleapis.com/open-cogs/stac-examples/20201211_223832_CS2_analytic.tif&gt;/ns2:bands
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://ogcincubator.github.io/bblocks-ogcapi-records/_sources/v1/schemas/linkTemplate/rules.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://ogcincubator.github.io/bblocks-ogcapi-records/_sources/v1/schemas/linkTemplate/rules.shacl:
- - Shape rec:testAllVarsInTemplate: *none*
-</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results</div>
-                                                                    
-                                                                    
-                                                                    <div class="font-monospace entry-message section-shacl ">Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
- - Shape geojson:FeatureShape: &lt;https://example.com/stac/raster/example-1/20201211_223832_CS2&gt;
- - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape geojson:GeometryShape: *none*
- - Shape geojson:LinkShape: *none*
-</div>
+                                                                    <div class="font-monospace entry-message section-json_schema ">Validation passed</div>
                                                     </div>
                                                 </div>
                                             </div>
